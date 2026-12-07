@@ -1,0 +1,13 @@
+mode,model,validation,selected,features,params
+answers,linear,0.6192847442281575,False,13,"{""k"": 13, ""C"": 0.010622896360316911}"
+answers,boost,0.7340425531914894,True,13,"{""k"": 13, ""leaves"": 24, ""rate"": 0.17890964640861629}"
+answers,ensemble,0.7166138524219103,False,13,{}
+user,linear,0.6355817111815301,False,19,"{""k"": 19, ""C"": 3.5093904781414595}"
+user,boost,0.7702580353100951,True,19,"{""k"": 19, ""leaves"": 24, ""rate"": 0.17890964640861629}"
+user,ensemble,0.7329108193752829,False,19,{}
+user_assistant,linear,0.6319601629696695,False,25,"{""k"": 25, ""C"": 3.5093904781414595}"
+user_assistant,boost,0.7781801720235401,True,25,"{""k"": 25, ""leaves"": 24, ""rate"": 0.17890964640861629}"
+user_assistant,ensemble,0.7451335445903123,False,25,{}
+history,linear,0.6396559529198732,False,31,"{""k"": 31, ""C"": 0.016626157457208416}"
+history,boost,0.8125848800362154,True,31,"{""k"": 31, ""leaves"": 24, ""rate"": 0.17890964640861629}"
+history,ensemble,0.7754640108646447,False,31,{}
